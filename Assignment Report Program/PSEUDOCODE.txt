@@ -1,0 +1,55 @@
+Smart Hospital Patient Appointment, Pharmacy Inventory and Alert Notification System
+====================================================================================
+
+BEGIN
+    LOAD records from JDBC database (patients, doctors, medicines, appointments)
+    IF database empty THEN
+        SEED demo doctors, medicines and patients
+    START notification dispatcher thread (wait/notify on shared queue)
+    REPEAT
+        DISPLAY menu
+        READ choice
+        CASE choice OF
+            1: READ patient details
+               VALIDATE age and phone
+               CREATE RegularPatient / SeniorCitizenPatient / PediatricPatient
+               INSERT via JDBC
+            2: REGISTER doctor and default slots
+            3: ADD medicine (Tablet or Syrup) and Hashtable stock
+            4: FOR each doctor DISPLAY free slots
+            5: FOR each medicine DISPLAY stock and dosage
+            6: BOOK appointment
+               IF duplicate BOOKED appointment THEN RAISE DuplicateAppointmentException
+               IF no free slot THEN ADD patient to waitlist and RAISE DoctorFullyBookedException
+               ELSE lock shared slot set, INSERT appointment, ENQUEUE reminder notification
+            7: CANCEL appointment using ListIterator
+               FREE slot
+               IF waitlist not empty THEN auto-book next patient
+            8: SEARCH patient in HashMap by ID
+            9: UPDATE patient and persist with JDBC
+           10: UPDATE medicine stock / name
+           11: DISPLAY waitlist queues
+           12: DISPENSE medicine; IF stock insufficient THEN RAISE OutOfStockException
+               IF stock <= reorder THEN ENQUEUE LowStockNotification
+           13: START two MAX_PRIORITY booking threads on shared doctor
+           14: GENERATE patient-visit report using Iterator
+           15: GENERATE pharmacy utilization report
+           16: LIST all collections
+           17: LAUNCH Applet (init, start)
+            0: STOP dispatcher thread and EXIT
+        END CASE
+    UNTIL choice = 0
+END
+
+BookAppointment (synchronized)
+    VALIDATE patient and doctor
+    SCAN appointments with Iterator for duplicates
+    SELECT preferred slot or first free slot
+    IF none free THEN enqueue waitlist and fail
+    ELSE persist BOOKED appointment and notify dispatcher
+END
+
+DispenseMedicine (synchronized on Inventory Hashtable)
+    IF qty > stock THEN fail
+    ELSE reduce stock, persist, maybe alert
+END

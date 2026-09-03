@@ -1,0 +1,113 @@
+Department of Computer Science and Engineering   
+Assignment Questions
+Course Code & Name: CSA09 – Programming in Java (SLOT B)
+Assignment Title:
+Smart Hospital Patient Appointment, Pharmacy Inventory and Alert Notification System using Java
+Course Outcome(s) – CO:
+CO1: Apply object-oriented programming principles such as classes, objects, encapsulation, data hiding, inheritance, and polymorphism to design and implement entity manipulations.
+CO2: Implement Collection Framework interfaces such as List, ArrayList, Set, Map, HashTable, and HashMap using iterators and generics to store, retrieve, and process groups of objects in web applications.
+CO3: Build multithreaded Java programs by applying thread priorities, synchronisation, and inter-thread communication mechanisms to achieve concurrent program execution and use exception handling techniques.
+Bloom's Taxonomy Level
+L2 – Understand; L3 – Apply; L4 – Analyse
+SDG Mapping (SDG 1-17)
+SDG 3 – Good Health and Well-being; SDG 9 – Industry, Innovation and Infrastructure; SDG 10 – Reduced Inequalities
+Problem Statement : Design, implement, and evaluate a menu-driven Java application to manage a Smart Hospital Patient Appointment, Pharmacy Inventory and Alert Notification System, where patients book appointments and are prescribed medicines, medicine stock is a limited resource that must be tracked accurately, and appointment-fulfilment activities must be handled reliably. The application shall automate the workflow — registering patients and doctors/medicines, displaying available appointment slots and medicine stock, booking and cancelling appointments, searching and updating patient/medicine records, maintaining a waitlist for fully booked doctors, generating patient-visit and pharmacy-inventory reports, and sending appointment-reminder and low-stock notifications. Core entities such as Patient, Doctor/Appointment, Medicine, Inventory, and Notification shall be modelled as encapsulated classes with suitable data members and member methods. Different patient categories or medicine types shall be organized through inheritance and polymorphism so that consultation-fee waivers, dosage rules, or notification behaviour can adapt at run time. Java Collection Framework classes such as ArrayList, Set, HashMap, and Hashtable shall be used with generics and Iterator/ListIterator for storing, retrieving, updating, and traversing records. The system shall use built-in and user-defined exception handling for invalid patient IDs, duplicate appointments, out-of-stock medicines, invalid input, and other exceptional conditions. Multithreading shall be incorporated to simulate concurrent appointment-booking and notification-dispatch tasks, using thread priorities, synchronization, and inter-thread communication to safely update shared appointment-slot and inventory information. The program shall provide a clean menu-driven interface and generate a meaningful patient-visit and inventory-utilization report.
+Assessment Rubrics
+Criteria (CO Mapping)
+Max Marks
+Excellent
+Good
+Satisfactory
+Needs Improvement
+Requirement Analysis, Java Fundamentals & Control Structures (CO1)
+10
+Correctly identifies all entities, workflow, inputs, outputs, and constraints; uses appropriate data types, operators, selection, iteration, and control structures accurately throughout.
+Identifies most entities and workflow with minor gaps; Java fundamentals and control structures are mostly correct.
+Basic requirements are identified; control structures are used but contain some inefficiencies or errors.
+Requirements are misunderstood; frequent errors in Java fundamentals or control flow affect correctness.
+Class Design: Encapsulation, Data Hiding & Member Methods (CO1)
+15
+Patient, Doctor/Appointment, Medicine, Inventory, and Notification classes are well designed with private data, suitable accessors/mutators, constructors, and cohesive methods; responsibilities are clearly separated.
+Classes and encapsulation are implemented correctly with minor design or access-specifier issues.
+Classes exist but encapsulation/data hiding is weak or responsibilities are partially mixed.
+Little or no meaningful class design; data is exposed directly and responsibilities are poorly organized.
+Inheritance & Polymorphism (CO1)
+10
+Clear inheritance hierarchy is implemented for relevant patient/medicine/notification types; method overriding and run-time polymorphism are used meaningfully.
+Inheritance and overriding are correctly implemented but polymorphic behaviour is limited.
+Basic inheritance is present, but overriding/polymorphism is incomplete or inconsistently applied.
+No meaningful inheritance hierarchy or polymorphism is implemented.
+Collection Framework, Generics & Iterators (CO2)
+15
+Appropriately uses ArrayList, Set, HashMap/Hashtable and generics; Iterator/ListIterator is used correctly for traversal, search, update, and removal operations.
+Most required collections and generics are used correctly with minor issues in traversal or data processing.
+Some collections are implemented, but usage is limited, partially correct, or lacks proper generics/iterators.
+Collection Framework requirements are largely missing or incorrectly implemented.
+Exception Handling & Robustness (CO3)
+10
+Effectively handles relevant built-in and user-defined exceptions using try-catch-finally/appropriate mechanisms; invalid inputs and conflicts are handled without terminating the program.
+Most exceptions are handled correctly; minor gaps remain in edge cases or validation.
+Some exception handling is present but important cases are missed or handled inconsistently.
+Exception handling is missing, inappropriate, or causes frequent program termination.
+Multithreading, Synchronization & Inter-thread Communication (CO3)
+15
+Multiple concurrent tasks are implemented correctly with thread priorities, synchronization, and inter-thread communication; shared data remains consistent.
+Multithreading and synchronization are correctly implemented with minor issues in coordination or priority handling.
+Threads are created and basic synchronization is attempted, but communication or shared-data handling is incomplete.
+Multithreading requirements are missing or unsafe; race conditions or major concurrency errors remain.
+Menu-Driven Functionality, Correctness & Report Generation (CO1/CO2/CO3)
+15
+All major features work correctly through a clean menu-driven interface, including search/update, exception handling, concurrent processing, and reports.
+Most features work correctly; minor bugs occur in edge cases, concurrency, or report formatting.
+Core features work, but one or more important functions are incomplete/buggy.
+Program is unreliable or major required features are missing/non-functional.
+Reflection: Design Decisions, SDG Relevance & Learning Outcomes (CO1/CO2/CO3)
+10
+Provides thoughtful justification of design choices, clearly connects the solution to SDG 3/9/10, and gives specific challenges, solutions, and learning outcomes.
+Provides general design justification and SDG connection; challenges and learning are mentioned with moderate detail.
+Reflection is present but generic; design choices, SDG relevance, or learning outcomes are weakly justified.
+No genuine reflection or meaningful connection to design, SDGs, and learning outcomes is provided.
+Deliverables
+To receive full credit, each submission must include the following deliverables:
+Pseudo code
+Implementation & Results
+GitHub Upload
+Instructions for Common Assignment, Evaluation and Submission
+1. Assignment Structure
+The common assignment shall be carried out as a team-based assignment.
+The same assignment question shall be assigned to all teams in the same class.
+Each team may consist of 2 or 3 students, depending on the complexity and scope of the problem.
+All teams shall independently design, develop, implement, test, analyze, and document their solution to the assigned problem.
+The assignment shall be mapped to the appropriate Course Outcome(s) (COs). More than one CO may be mapped wherever relevant.
+Students shall be informed about the CO(s) mapped to the assignment and the expected learning outcomes.
+2. Assignment Submission Requirements
+Each team shall submit a complete assignment report containing the following:
+Problem Statement and Problem Formulation
+Objective and Expected Outcomes
+Requirements, Constraints and Assumptions
+Application of Relevant Course Knowledge / Concepts
+Design / Proposed Solution / Methodology
+Algorithm / Pseudocode / Flowchart, wherever applicable
+Implementation / Source Code and Environment / Tools Used
+Test Cases and Expected/Actual Results
+Execution Screenshots / Outputs
+Results and Validation – appropriate tables, graphs, performance metrics, experimental observations, or other evidence, wherever applicable
+Analysis, Comparison, Trade-offs and Justification of the Final Solution
+Broader Considerations / SDG Relevance, wherever applicable
+Conclusion, Limitations and Possible Improvements
+Individual Contribution of Group Members
+References, including datasets, software/tools and other sources used, wherever applicable
+One-Page Individual Reflection
+The one-page individual reflection shall briefly describe the design/development decisions, challenges faced, learning gained, relevant SDG connection, and how the assignment contributed to attaining the mapped CO(s).
+3. Plagiarism. and Originality
+All submitted assignments shall be checked for plagiarism.
+Each team must submit original work and comply with the prescribed plagiarism limit.
+Although all teams are assigned the same problem, the solution design and development, implementation, analysis, results, documentation, and reflection must represent the team's own work.
+Any external sources, datasets, code, tools, or other resources used shall be properly acknowledged and referenced.
+4. Submission Deadline and Mode
+The assignment must be completed and submitted within 2 days.
+Completed assignments must be collected from all teams within the stipulated deadline.
+Each team must upload the complete assignment work and source code to GitHub .
+The final assignment report must be submitted through Google Classroom (GCR).
+The GitHub repository link must also be submitted in GCR  .
+Important: All members of each team must actively participate in the assignment. The individual contribution of each group member must be clearly specified in the report, and each member must submit the required individual reflection.
